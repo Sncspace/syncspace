@@ -7,8 +7,8 @@ beats={"rock":"scissors",
        "scissors":"paper"}
 you=input("your move:").lower()
 if you == computer:
-  print("draw!")
+  print("draw")
 elif beats[you] == computer:
-  print("you win!")
+  print("you win")
 else:
-  print("you lose!")
+  print("you lose")
